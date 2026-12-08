@@ -54,15 +54,3 @@ Jalankan dari folder `code/` (path data `../dataset/processed/...`); gambar disi
 
 ## Jurnal Tujuan
 https://journal.uvers.ac.id/index.php/jodens/id/index
-
-## Struktur folder
-```
-README.md
-manuscript/   jurnal, daftar pertanyaan (.docx dan .pdf)
-code/         Klasifikasi_Prodi.ipynb, requirements.txt
-dataset/
-  raw/        data mentah (lihat catatan)
-  processed/  data hasil preprocessing
-figures/      gambar visualisasi (.png)
-submission/   bukti submit jurnal
-```
